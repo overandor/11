@@ -1,0 +1,295 @@
+:root {
+    --primary-color: #8B5CF6;
+    --background-light: #F0F4F8;
+    --background-dark: #1F2937;
+    --text-light-primary: #374151;
+    --text-dark-primary: #E5E7EB;
+    --text-light-secondary: #6B7280;
+    --text-dark-secondary: #9CA3AF;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    background-color: var(--background-light);
+    color: var(--text-light-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+body.dark {
+    background-color: var(--background-dark);
+    color: var(--text-dark-primary);
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.menu-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px #D8DFE6, -5px -5px 10px #FFFFFF;
+}
+
+body.dark .menu-icon {
+    box-shadow: 5px 5px 10px #1A222B, -5px -5px 10px #24303F;
+}
+
+header h1 {
+    flex-grow: 1;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.hero-section {
+    position: relative;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 5px 5px 10px #D8DFE6, -5px -5px 10px #FFFFFF;
+    background: linear-gradient(135deg, #BFDBFE, #FBCFE8, #D1FAE5);
+    color: white;
+    text-align: center;
+}
+
+body.dark .hero-section {
+    box-shadow: 5px 5px 10px #1A222B, -5px -5px 10px #24303F;
+}
+
+.hero-section img {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+}
+
+.hero-section h2 {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    font-weight: 800;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.input-section {
+    margin-bottom: 2rem;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    border-radius: 1rem;
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+    box-shadow: inset 5px 5px 10px #D8DFE6, inset -5px -5px 10px #FFFFFF;
+}
+
+body.dark .input-wrapper {
+    box-shadow: inset 5px 5px 10px #1A222B, inset -5px -5px 10px #24303F;
+}
+
+.input-wrapper input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 1rem 0;
+    font-size: 1rem;
+    color: var(--text-light-primary);
+}
+
+body.dark .input-wrapper input {
+    color: var(--text-dark-primary);
+}
+
+.input-wrapper .material-symbols-outlined {
+    cursor: pointer;
+    color: var(--text-light-secondary);
+}
+
+body.dark .input-wrapper .material-symbols-outlined {
+    color: var(--text-dark-secondary);
+}
+
+#discover-value-btn {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, #A78BFA, #8B5CF6);
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px #D8DFE6, -5px -5px 10px #FFFFFF;
+    transition: box-shadow 0.15s ease;
+}
+
+body.dark #discover-value-btn {
+    box-shadow: 5px 5px 10px #1A222B, -5px -5px 10px #24303F;
+}
+
+#discover-value-btn:active {
+    box-shadow: inset 2px 2px 5px #D8DFE6, inset -2px -2px 5px #FFFFFF;
+}
+
+body.dark #discover-value-btn:active {
+    box-shadow: inset 2px 2px 5px #1A222B, inset -2px -2px 5px #24303F;
+}
+
+.appraisal-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.appraisal-section h4 {
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: var(--text-light-secondary);
+    margin-bottom: 1rem;
+}
+
+body.dark .appraisal-section h4 {
+    color: var(--text-dark-secondary);
+}
+
+.progress-circle-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-circle {
+    position: relative;
+    width: 256px;
+    height: 256px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 5px 5px 10px #D8DFE6, inset -5px -5px 10px #FFFFFF;
+}
+
+body.dark .progress-circle {
+    box-shadow: inset 5px 5px 10px #1A222B, inset -5px -5px 10px #24303F;
+}
+
+.progress-circle svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.progress-circle .progress-background {
+    fill: none;
+    stroke: var(--primary-color);
+    stroke-opacity: 0.2;
+    stroke-width: 6;
+}
+
+body.dark .progress-circle .progress-background {
+    stroke-opacity: 0.3;
+}
+
+.progress-circle .progress-bar {
+    fill: none;
+    stroke: var(--primary-color);
+    stroke-width: 6;
+    stroke-linecap: round;
+}
+
+.appraisal-value {
+    position: relative;
+    z-index: 1;
+    width: 85%;
+    height: 85%;
+    border-radius: 50%;
+    background-color: var(--background-light);
+    box-shadow: 5px 5px 10px #D8DFE6, -5px -5px 10px #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body.dark .appraisal-value {
+    background-color: var(--background-dark);
+    box-shadow: 5px 5px 10px #1A222B, -5px -5px 10px #24303F;
+}
+
+.appraisal-value p {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.appraisal-value span {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-light-secondary);
+    margin-top: 0.25rem;
+}
+
+body.dark .appraisal-value span {
+    color: var(--text-dark-secondary);
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    color: var(--text-light-secondary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.2s ease;
+}
+
+body.dark footer a {
+    color: var(--text-dark-secondary);
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.progress-circle.loading .appraisal-value {
+    animation: spin 1s linear infinite;
+}

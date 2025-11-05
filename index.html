@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Appraisal Oracle</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body class="dark">
+    <div class="container">
+        <header>
+            <div class="menu-icon">
+                <span class="material-symbols-outlined">menu</span>
+            </div>
+            <h1>NFT Collector's Guide</h1>
+        </header>
+        <main>
+            <div class="hero-section">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhpRjLId75sX3Ki3Nn9cdzHeh1N7kMSwJR-H47bjnT9Hd3wMJETxxVJKgIpqUtYmrQqHP857TfknKKlezFdSttCrqTs54s_sG-84ms3nt0K0fqQ8bLsTASXqGPVHNDtsv5Vs219PRGYPsunHzZzD9_ku0EHuoA6phxPf1dTFgA4-5zDIv35DfP_IFcpz7ERlpWgfWMphO4rCAKSwyztSfr4rwBc3jf06GsquHet_4QyJ1suHTxRgNWS7Fqs0H3KcNCXGbvtfEs3T4" alt="Placeholder NFT">
+                <h2>What's Your NFT's Story?</h2>
+            </div>
+            <div class="input-section">
+                <div class="input-wrapper">
+                    <input type="text" placeholder="Paste NFT link or ID">
+                    <span class="material-symbols-outlined">content_paste</span>
+                </div>
+                <button id="discover-value-btn">Discover Value</button>
+            </div>
+            <div class="appraisal-section">
+                <h4>Your NFT's Appraisal</h4>
+                <div class="progress-circle-container">
+                    <div class="progress-circle">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="progress-background" cx="50" cy="50" r="45"></circle>
+                            <circle class="progress-bar" cx="50" cy="50" r="45" stroke-dasharray="282.74" stroke-dashoffset="62.2"></circle>
+                        </svg>
+                        <div class="appraisal-value">
+                            <p>$1,250</p>
+                            <span>Estimated Value</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <a href="#">
+                <span class="material-symbols-outlined">history</span>
+                View Appraisals History
+            </a>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
